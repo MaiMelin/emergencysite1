@@ -1,0 +1,65 @@
+:root {
+  /* ------------- PRIMÆRE FARVER ------------- */
+  --color-bg: #f7f6f6; /* lys, blød gul-beige – varm baggrund */
+  --color-head-bg: #f7e54b; /* FRIV-inspireret gul, let dæmpet */
+
+  /* Logotype */
+  --color-logotype-bg: transparent;
+  --color-text-logotype: #2a2926;
+  --font-logotype-size: 2rem;
+
+  /* Menu / Navigation */
+  --color-menu-bg: #6b4cb3; /* hovedlilla – FRIV */
+  --color-link-bg: #7fe080; /* blød grøn knap */
+  --color-link-hover: #f9ec7a; /* lys gul hover */
+  --color-link-active: #5e409f; /* mørkere lilla */
+  --border-radius-links: 4px;
+
+  /* Headlines */
+  --font-h1-size: 2rem;
+  --font-sub1-size: 1.2rem;
+  --font-h2-size: 1.4rem;
+  --font-h3-size: 1.2rem;
+
+  --color-headline-bg: transparent;
+  --color-headline-text-page: #242223; /* mørk tekst → god kontrast */
+
+  /* Tekst */
+  --color-text: #313134;
+  border-color: #7fe080;
+  --color-text-inverted: #f9f9f9;
+
+  /* Margins */
+  --margin-head-bottom: 10px;
+
+  /* Borders */
+  --border-radius: 10px;
+
+  /* ------------- CARDS ------------- */
+  --color-card-bg: #f7f6ef; /* lys creamy gul */
+  --color-cta-card-bg: #f5da49; /* dæmpet FRIV-gul CTA */
+
+  /* News cards */
+  --color-news-bg: #fffbe9; /* lys varm gul – meget FRIV */
+  --color-news-bg-inverted: #6b4cb3; /* lilla invert */
+  --color-cta-newscard-bg: #f5da49; /* gul CTA */
+  --color-cta-newscard-bg-inverted: #7fe080; /* grøn CTA */
+
+  /* Fonts */
+  --font-family-sans: "Rubik", ui-sans-serif;
+
+  /* Text sizes */
+  --logotype-size: 1rem;
+  --headline1-size: 2rem;
+  --headline2-size: 1.4rem;
+  --headline3-size: 1.2rem;
+  --bodytext-size: 1rem;
+  --cta-text-size: 1rem;
+  --followup-text-size: 1rem;
+  --form-submit-size: 1rem;
+
+  /* Infographics */
+  --color-info-bg: #efeacd; /* lys beige – neutral */
+  --color-infobox-1-bg: #fff6c9; /* gul lys */
+  --color-infobox-2-bg: #d3c7f3; /* meget lys lilla */
+}

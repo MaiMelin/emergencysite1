@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> HUND EMERGENCY </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+
+    <section id="form-section">
+
+      <article id="form-info">
+        <h2>Overskrift</h2>
+        <p>Tekst</p>
+      </article>
+      <form id="webform"></form>
+    </section>
+    <section id="form-summary">
+      <h2>Summary</h2>
+
+      <article>
+        <p class="placeholder">Opsummering</p>
+      </article>
+    </section>
+  </main>
+
+
+  <div class="form-box">
+    <form id="webform">
+      <!-- Label forbinder teksten med inputfeltet -->
+      <label for="fornavn">Fornavn</label>
+      <!-- input type="text" til almindelig tekst -->
+      <input type="text" id="fornavn" name="fornavn" placeholder="Skriv dit fornavn" required />
+
+      <label for="Hundenavn">Hundens navn </label>
+      <input type="text" id="Hundenavn" name="Hundenavn" placeholder="Skriv hundens navn" required />
+
+      <label for="situation">Beskriv situationen</label>
+      <!-- textarea til længere tekst -->
+      <textarea id="situation" name="situation" rows="4" placeholder="Beskriv hvad der sker..."></textarea>
+
+      <label for="loesning">Har du fundet en løsning?</label>
+      <!-- select = dropdown -->
+      <select id="loesning" name="loesning">
+        <option value="">-- Vælg --</option>
+        <option value="ja">Ja</option>
+        <option value="nej">Nej</option>
+      </select>
+
+      <label for="loesningsvar">Hvad var din løsning?</label>
+      <input type="text" id="loesningsvar" name="loesningsvar"
+        placeholder="Beskriv hvordan du fik løst dit emergency" />
+
+      <button type="submit">Send indberetning</button>
+    </form>
+  </div>
+
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+</body>
+
+</html>

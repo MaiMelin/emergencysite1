@@ -1,0 +1,245 @@
+html {
+  font-family: var(--font-family-sans);
+  color: var(--color-text);
+  background-color: #fbf57b;
+}
+
+header {
+  height: min-content;
+  color: #52f760;
+}
+
+#main-disclamer {
+  height: 225px;
+  background-color: var(--color-head-bg);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 2rem;
+  padding-bottom: 2%;
+  margin-bottom: var(--margin-head-bottom);
+}
+
+#main-disclamer-content {
+  display: flex;
+  column-gap: 1rem;
+}
+
+main section {
+  padding: 20px;
+  border-radius: var(--border-radius);
+}
+
+h1 {
+  font-size: var(--font-h1-size);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-inverted);
+  margin: 5px 0;
+  line-height: 1.3rem;
+  text-align: left;
+}
+
+#instruction h1,
+#register h1 {
+  margin: 40px 0 20px 0;
+  padding: 15px 30px;
+  background-color: var(--color-head-bg);
+  font-size: var(--font-h2-size);
+}
+
+#instruction p {
+  grid-column: 1/-1;
+  margin-bottom: 20px;
+  font-size: var(--font-h2-size);
+  line-height: 1.5rem;
+}
+
+.sub {
+  font-size: var(--font-sub1-size);
+  font-weight: var(--font-weight-light);
+  color: var(--color-text-inverted);
+}
+
+h2 {
+  font-size: var(--headline2-size);
+}
+
+h3 {
+  font-size: var(--headline3-size);
+}
+
+main > h1 {
+  width: calc(80% - 6rem);
+}
+
+#main-disclamer-content,
+#logotype-wrapper,
+#logotype-wrapper h1,
+#logotype-wrapper p {
+  background: none !important;
+}
+
+#logotype-wrapper-logo {
+  color: #52f760;
+  font-weight: bold;
+  font-size: 1.4rem;
+
+  /* sort outline via text-shadow */
+  text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000,
+    2px 2px 0 #000;
+}
+/* NAVIGATION STRUCTURES */
+header > nav {
+  height: 100%;
+  background-color: var(--color-menu-bg);
+}
+
+nav ul {
+  list-style: none;
+}
+
+a {
+  font-family: var(--font-family-sans);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+/* Måske skal du lave en ny regel for logotype-wrapper, når du har lavet din logotype */
+#logotype-wrapper {
+  background-color: var(--color-logotype-bg);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 3.6rem;
+}
+
+#logotype-wrapper > a {
+  color: var(--color-text-logotype);
+  font-size: var(--font-logotype-size);
+  font-weight: var(--font-weight-medium);
+  width: max-content;
+  margin-left: 1rem;
+}
+
+/* Global menu */
+header nav li a {
+  margin: 1.5rem;
+  background-color: var(--color-link-bg);
+  color: var(--color-text);
+  font-size: var(--followup-text-size);
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius-links);
+}
+
+/* Pilen efter menu-tekst */
+header > nav li > a:after {
+  content: " \2192";
+}
+
+/* Global menu hover effekt - Lav den om til det, du synes */
+nav a:hover {
+  background-color: var(--color-link-hover);
+}
+
+nav a:active {
+  background-color: var(--color-link-active);
+}
+
+/* Forms */
+
+#webform {
+  max-width: 450px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  font-family: Arial, sans-serif;
+}
+
+#webform label {
+  font-weight: 600;
+}
+
+#webform input,
+#webform textarea,
+#webform select {
+  padding: 0.6rem;
+  border: 2px solid #ccc;
+  border-radius: 9px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: aliceblue;
+}
+
+#webform button {
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #8f2bc9;
+  color: rgb(239, 230, 101);
+  cursor: pointer;
+}
+
+.form-box {
+  background-color: #f9f266; /* farven på baggrunden */
+  padding: 20px; /* luft rundt om formen */
+  width: 300px; /* bredde på boksen */
+  margin: 40px auto; /* centrerer boksen */
+  border: 3px solid #000; /* firkantet kant - valgfrit */
+  border-radius: 0px; /* 0 = helt firkantet */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* skygge, valgfrit */
+}
+
+/* FOOTER */
+footer a {
+  font-size: 0.7rem;
+}
+
+#logotype-wrapper h1,
+#logotype-wrapper p.sub {
+  line-height: 1.3; /* giver luft mellem linjerne */
+}
+
+#logotype-wrapper h1 {
+  margin-bottom: 15px; /* ekstra spacing */
+}
+
+#logotype-wrapper p.sub {
+  margin-top: 10px; /* ekstra spacing */
+}
+
+/*LOGO*/
+
+img[src="img/hund-logo.svg"] {
+  width: 130px;
+  height: auto;
+}
+
+[popover] {
+  opacity: 0;
+  rotate: 360deg;
+  transition: 0.5s allow-discrete;
+}
+
+:popover-open {
+  opacity: 1;
+  rotate: none;
+}
+
+.titel h1 {
+  color: rgb(34, 34, 34); /* fyldfarve */
+  -webkit-text-stroke: 1.5px red; /* tykkelse + farve rundt om bogstaverne */
+  /* For ikke-webkit browsere vil kun color vises */
+}
+
+.titel p {
+  color: rgb(38, 38, 38);
+}
+
+.dailyh2 h2 {
+  color: #000;
+}
